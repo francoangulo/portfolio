@@ -125,6 +125,8 @@ export function CustomMDX(props) {
       {...props}
       components={{ ...components, ...(props.components || {}) }}
       options={{
+        // Local, trusted MDX only: allow JSX props like data={{...}} (dangerous JS stays blocked)
+        blockJS: false,
         mdxOptions: {
           remarkPlugins: [remarkMath],
           rehypePlugins: [rehypeKatex],
