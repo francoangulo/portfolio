@@ -9,7 +9,6 @@ export const metaData = {
 export const socialLinks = {
   twitter: "https://x.com/onedev__",
   github: "https://github.com/francoangulo",
-  instagram: "https://www.instagram.com/onedev__",
   linkedin: "https://www.linkedin.com/in/franco-angulo/",
   email: "mailto:francoangulo2001@gmail.com",
 };
